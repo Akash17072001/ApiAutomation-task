@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "required": ["id", "products", "total", "discountedTotal", "userId"],
+  "properties": {
+    "id": { "type": "number" },
+    "userId": { "type": "number" },
+    "total": { "type": "number" },
+    "discountedTotal": { "type": "number" },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "price", "quantity", "total"],
+        "properties": {
+          "id": { "type": "number" },
+          "price": { "type": "number" },
+          "quantity": { "type": "number" },
+          "total": { "type": "number" }
+        }
+      }
+    }
+  }
+}
